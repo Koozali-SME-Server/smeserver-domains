@@ -1,10 +1,10 @@
 # $Id: e-smith-domains.spec,v 1.6 2023/08/07 13:29:29 brianr Exp $
 
-Summary: e-smith server and gateway - domains module
-%define name e-smith-domains
+Summary: smeserver server and gateway - domains module
+%define name smeserver-domains
 Name: %{name}
 %define version 2.6.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -22,10 +22,14 @@ BuildRequires: e-smith-devtools >= 1.11.0-03
 AutoReqProv: no
 
 
+Provides: e-smith-domains
 %description
-e-smith server and gateway software - domains module.
+smeserver server and gateway software - domains module.
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-8.sme
+- Rename to smeserver-domains [SME: 12359]
+
 * Thu Oct 26 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-7.sme
 - Roll up patches and move to git repo [SME: 12338]
 
