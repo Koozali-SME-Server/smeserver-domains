@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - domains module
 %define name smeserver-domains
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -13,12 +13,12 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base >= 4.13.15-76
+Requires: smeserver-base >= 4.13.15-76
 Requires: perl(HTML::Tabulate) >= 0.23
-Requires: e-smith-formmagick >= 1.4.0-12
+Requires: smeserver-formmagick >= 1.4.0-12
 BuildRequires: perl(Test::Inline) >= 0.12
 BuildRequires: perl
-BuildRequires: e-smith-devtools >= 1.11.0-03
+BuildRequires: smeserver-devtools >= 1.11.0-03
 AutoReqProv: no
 
 
@@ -27,6 +27,9 @@ Provides: e-smith-domains
 smeserver server and gateway software - domains module.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
