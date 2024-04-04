@@ -52,10 +52,10 @@ templates2events("/var/service/dnscache.forwarder/root/servers/@", $event);
 templates2events("/var/service/dnscache.forwarder/config", $event);
 
 #--------------------------------------------------
-# actions for e-smith-domains-update event
+# actions for smeserver-domains-update event
 #--------------------------------------------------
 
-$event = "e-smith-domains-update";
+$event = "smeserver-domains-update";
 
 templates2events("/home/e-smith/ssl.pem/pem", $event);
 safe_symlink("reload", "root/etc/e-smith/events/$event/services2adjust/tinydns");
