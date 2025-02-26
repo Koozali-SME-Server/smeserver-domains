@@ -15,7 +15,7 @@ panel_link("domains", $panel);
 
 $event = "domain-create";
 
-safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/tinydns");
+safe_symlink("reload", "root/etc/e-smith/events/$event/services2adjust/tinydns");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache.forwarder");
 templates2events("/var/service/dnscache/root/servers/@", $event);
@@ -29,7 +29,7 @@ templates2events("/home/e-smith/ssl.pem/pem", $event);
 
 $event = "domain-delete";
 
-safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/tinydns");
+safe_symlink("reload", "root/etc/e-smith/events/$event/services2adjust/tinydns");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache.forwarder");
 templates2events("/var/service/dnscache/root/servers/@", $event);
@@ -44,7 +44,7 @@ templates2events("/home/e-smith/ssl.pem/pem", $event);
 $event = "domain-modify";
 
 templates2events("/home/e-smith/ssl.pem/pem", $event);
-safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/tinydns");
+safe_symlink("reload", "root/etc/e-smith/events/$event/services2adjust/tinydns");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache");
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/dnscache.forwarder");
 templates2events("/var/service/dnscache/root/servers/@", $event);
