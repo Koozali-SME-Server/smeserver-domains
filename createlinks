@@ -3,13 +3,6 @@
 use esmith::Build::CreateLinks  qw(:all);
 
 #--------------------------------------------------
-# functions for manager panel
-#--------------------------------------------------
-my $panel = "manager";
-
-panel_link("domains", $panel);
-
-#--------------------------------------------------
 # actions for domain-create event
 #--------------------------------------------------
 

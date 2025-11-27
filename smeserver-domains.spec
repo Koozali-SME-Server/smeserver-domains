@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - domains module
 %define name smeserver-domains
 Name: %{name}
 %define version 11.0.0
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -27,6 +27,9 @@ Provides: e-smith-domains
 smeserver server and gateway software - domains module.
 
 %changelog
+* Wed Nov 26 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-6.sme
+- remove old server-manager panel [SME: 13338]
+
 * Tue Feb 25 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-5.sme
 - update for tinydns new systemd unit [SME: 12944]
 
