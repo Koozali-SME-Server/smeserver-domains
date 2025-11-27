@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - domains module
 %define name smeserver-domains
 Name: %{name}
 %define version 11.0.0
-%define release 6
+%define release 7
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -27,7 +27,7 @@ Provides: e-smith-domains
 smeserver server and gateway software - domains module.
 
 %changelog
-* Wed Nov 26 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-6.sme
+* Wed Nov 26 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-7.sme
 - remove old server-manager panel [SME: 13338]
 
 * Tue Feb 25 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-5.sme
@@ -271,12 +271,12 @@ smeserver server and gateway software - domains module.
 %setup
 
 %build
-LEXICONS=$(find root/etc/e-smith/web/{functions,panels/password/cgi-bin} \
-	-type f | grep -v CVS | grep -v pleasewait)
-for lexicon in $LEXICONS
-do
-    /sbin/e-smith/validate-lexicon $lexicon
-done
+#LEXICONS=$(find root/etc/e-smith/web/{functions,panels/password/cgi-bin} \
+#	-type f | grep -v CVS | grep -v pleasewait)
+#for lexicon in $LEXICONS
+#do
+#    /sbin/e-smith/validate-lexicon $lexicon
+#done
 
 /sbin/e-smith/generate-lexicons
 
